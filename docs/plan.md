@@ -6,8 +6,8 @@
 
 | Milestone | What | State |
 | --- | --- | --- |
-| Before M0 | A short note to the A4L team, built from the design's §1 and §5 | Not drafted; Amos sends it or approves it first |
-| **M0** | Check the facts with A4L: whether Caliper `extensions` and `learningObjectives` survive its validation, how results can leave it, whether a manifest can be joined in an analysis payload, whether its payload schema is published | Not started |
+| Before M0 | A short note to the A4L team, built from the design's §1 and §5 | Sent by Amos 2026-11-30, by email to Dr. Goel and Dr. Thajchayapong; kept as sent in [`a4l-team-note.md`](a4l-team-note.md) |
+| **M0** | Check the facts with A4L: whether Caliper `extensions` and `learningObjectives` survive its validation, how results can leave it, whether a manifest can be joined in an analysis payload, whether its payload schema is published | Asked 2026-11-30, the note's four questions; waiting on the A4L team's reply |
 | M1 | The core and `manifest`: mapping from `ExternalRef`s and confirmed names, the manifest table, the instance profile | The columns and the CSV writer only (`src/manifest.ts`) |
 | M2 | `pull`: the dataset, its attachments, metrics and findings from a results table, against a seeded hub | Not started |
 | M3 | `compare` and the refinement loop | Not started |

@@ -10,7 +10,7 @@ A4L collects learning data from the LMS, the student information system and a co
 
 Learner data never enters Armature or stays with the bridge: only aggregates over groups of 10 or more cross, and a person decides every change to the design.
 
-**Status:** accepted 2026-11-22; nothing is built yet beyond the manifest's columns (`src/manifest.ts`). The first step, M0, is checking the plan's facts about A4L with the A4L team. The design, with every decision and its reason, is Armature's [docs/a4l-bridge-plan.md](https://github.com/mossglenn/armature/blob/main/docs/a4l-bridge-plan.md); this repository's own state is [docs/plan.md](docs/plan.md).
+**Status:** accepted 2026-11-22; nothing is built yet beyond the manifest's columns (`src/manifest.ts`). The first step, M0, is checking the plan's facts about A4L with the A4L team; the note asking was sent 2026-11-30 ([docs/a4l-team-note.md](docs/a4l-team-note.md)), and M0 waits on their reply. The design, with every decision and its reason, is Armature's [docs/a4l-bridge-plan.md](https://github.com/mossglenn/armature/blob/main/docs/a4l-bridge-plan.md); this repository's own state is [docs/plan.md](docs/plan.md).
 
 This is an independent project, not affiliated with Georgia Tech, AI-ALOE or 1EdTech.
 
