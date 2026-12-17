@@ -2,6 +2,35 @@
 
 One entry per session, newest first, never trimmed (`practice.md` § Sessions). Read only when `SESSION.md` points here, or when no decision record or document says why something is as it is.
 
+## 2026-12-17 (the bridge moved onto the shared practice; PR #2 here, armature-practice PR #9)
+
+**Where things stood at the close.** **Before M1, 2026-12-17; `main` at `10347ec`.** The design is accepted (2026-11-22; Armature's `docs/a4l-bridge-plan.md`), and of it only the manifest's columns and CSV writer are built (`src/manifest.ts`; `docs/plan.md` §1). The note to the A4L team that opens M0 was sent 2026-11-30 (PR #1), and M0 waits on their reply. `@armature/client` and `@armature/types` are pinned at Armature `b41f89e`. This repo is on the shared practice since PR #2, and `check-sync.sh armature-a4l` reports `ok`; the migration's in-use check is left (What's Next 1).
+
+### Done
+
+- **This repo's step of the migration** (`armature-practice` GitHub issue #2, `claude/migration.md` §6 included). PR #2 (rebase, `5a443c5` to `10347ec`): `CLAUDE.md` in the shape of `templates/CLAUDE.md`, importing `practice.md` and `hub-client.md`; `.claude/SESSION.md` and this file; `docs/plan.md`'s status line and §1, retitled "The milestones", what waits moved to `SESSION.md`; the README's pointer; a dated note under the note's banner (C1); the issue templates and `SECURITY.md`; `.gitignore` gains `.planning/` and `.DS_Store`. CI passed on the pull request and on `main`.
+- **`armature-practice` PR #9** (`d4a60a6`): the statement table, `migration/armature-a4l.md`, 64 rows, checked forward and backward, with Amos's decisions.
+- **On GitHub:** the label `waiting`; private vulnerability reporting on; two boxes on `armature-practice` GitHub issue #5 (whether `practice.md` names C1's exception; the PDF and web-fetch facts for `tooling.md`). `check-sync.sh armature-a4l` reports `ok`.
+- **Issues filed:** GitHub issue #3 (M1), #4 (M2, blocked by #3), #5 (a linter in `check`).
+- **The import flags** for this checkout set `true` in `~/.claude.json` (D9).
+
+### Session notes
+
+- The table was shown before anything else was written; Amos accepted every recommendation.
+- One new conflict (C1): the note sent to the A4L team is outreach in a public repository, which `practice.md` keeps out. It stays as an exception; the team's replies stay out, and what they settle goes in only with their agreement.
+- The backward reader found nothing major lost. Its nine findings, each spot-checked, are in the table: four corrections to `CLAUDE.md` (the design's sections, the instructor's exception, the credentials' "first version", the demo-coverage dot rule), two GitHub issue #5 boxes, and Armature's wrong citations for Armature's step (row X12).
+- No M0 issue: an issue about waiting on the A4L team's reply would be outreach in a public repo's issues (the `github-issues` skill's Never), so M0 stays in `SESSION.md` What's Next 2. D3 narrowed so, in the close's summary.
+
+### Facts from 2026-12-17 worth keeping
+
+- `~/.claude.json` was backed up to `~/.claude.json.bak-a4l-2026-12-17` before the flags were set.
+- Armature's design plan is out of date in places this repo depends on: §12's "Node 20 or later" (this repo requires 22), and §14 cited for "Before M0" and M0's acceptance, which are §16 (the table's X5 and X12; `SESSION.md` What's Next 1).
+
+### Decisions taken
+
+- **C1 and D1 to D12, all as recommended** (Amos, 2026-12-17). Home: `armature-practice`'s `migration/armature-a4l.md`, "For Amos: decided 2026-12-17"; C1 also in `CLAUDE.md`'s What not to do and the note's dated note.
+- **D3 narrowed at the close:** M1, M2 and the linter filed as issues; M0 not, for the reason above.
+
 ## Before this file
 
 Every session on this bridge until 2026-12-17 ran from Armature, and its log is Armature's `.claude/HISTORY.md`:
