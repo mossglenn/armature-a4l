@@ -2,6 +2,25 @@
 
 One entry per session, newest first, never trimmed (`practice.md` § Sessions). Read only when `SESSION.md` points here, or when no decision record or document says why something is as it is.
 
+## 2026-12-17, evening (the migration's in-use check; armature-practice PR #10)
+
+**Where things stood at the close.** **Before M1, 2026-12-17; `main` at `213cb4d`.** The design is accepted (2026-11-22; Armature's `docs/a4l-bridge-plan.md`), and of it only the manifest's columns and CSV writer are built (`src/manifest.ts`; `docs/plan.md` §1). The note to the A4L team that opens M0 was sent 2026-11-30 (PR #1), and M0 waits on their reply. `@armature/client` and `@armature/types` are pinned at Armature `b41f89e`. This repo is on the shared practice since PR #2, and its step of the migration is done: the in-use check passed, and `armature-practice` PR #10 marked it checked.
+
+### Done
+
+- **The migration's in-use check passed:** both import flags were `true` before the session started; `practice.md` and `modules/hub-client.md` loaded with no approval dialog; `check-sync.sh armature-a4l` reports `ok`.
+- **`armature-practice` PR #10** (rebase, `3a68f6f`): row G18 of `migration/armature-a4l.md` marked checked.
+- **A dated comment on `armature-practice` GitHub issue #2:** this repo's step done, naming PR #2 here and `armature-practice` PRs #9 and #10, with what Armature's step should fix (the table's X5 and X12). The issue's first box (Ledger, Lint, MCP, A4L) ticked.
+
+### Session notes
+
+- The check was read from this session itself: the imported rules were present in its instructions, and the flags confirmed in `~/.claude.json`.
+- The comment follows MCP's form, citing its table's rows (X5 and X12, as MCP's cited X3 and X9).
+
+### Moved from SESSION.md
+
+- What's Next 1, the in-use check, with the four fixes for Armature's step; those fixes now live in `armature-practice` GitHub issue #2's comment of 2026-12-17.
+
 ## 2026-12-17 (the bridge moved onto the shared practice; PR #2 here, armature-practice PR #9)
 
 **Where things stood at the close.** **Before M1, 2026-12-17; `main` at `10347ec`.** The design is accepted (2026-11-22; Armature's `docs/a4l-bridge-plan.md`), and of it only the manifest's columns and CSV writer are built (`src/manifest.ts`; `docs/plan.md` §1). The note to the A4L team that opens M0 was sent 2026-11-30 (PR #1), and M0 waits on their reply. `@armature/client` and `@armature/types` are pinned at Armature `b41f89e`. This repo is on the shared practice since PR #2, and `check-sync.sh armature-a4l` reports `ok`; the migration's in-use check is left (What's Next 1).
