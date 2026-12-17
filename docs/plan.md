@@ -1,18 +1,18 @@
 # The A4L bridge: plan
 
-*Status: accepted 2026-11-22, nothing built but the manifest's columns. The whole design (why the bridge exists, what A4L gives a tool, the manifest and the stamp, evidence back, privacy, the build order and the thirteen decided questions) is Armature's [`docs/a4l-bridge-plan.md`](https://github.com/mossglenn/armature/blob/main/docs/a4l-bridge-plan.md). This file holds what is the bridge's alone: where each milestone stands, the decisions taken in this repository, and the choices made while building.*
+*The whole design (why the bridge exists, what A4L gives a tool, the manifest and the stamp, evidence back, privacy, the build order and the thirteen decided questions) is Armature's [`docs/a4l-bridge-plan.md`](https://github.com/mossglenn/armature/blob/main/docs/a4l-bridge-plan.md). This file holds what is the bridge's alone: what each milestone has built, the decisions taken in this repository, and the choices made while building. Where the work stands is `.claude/SESSION.md`.*
 
-## 1. Where it stands
+## 1. The milestones
 
-| Milestone | What | State |
+| Milestone | What | Built |
 | --- | --- | --- |
 | Before M0 | A short note to the A4L team, built from the design's §1 and §5 | Sent by Amos 2026-11-30, by email to Dr. Goel and Dr. Thajchayapong; kept as sent in [`a4l-team-note.md`](a4l-team-note.md) |
-| **M0** | Check the facts with A4L: whether Caliper `extensions` and `learningObjectives` survive its validation, how results can leave it, whether a manifest can be joined in an analysis payload, whether its payload schema is published | Asked 2026-11-30, the note's four questions; waiting on the A4L team's reply |
-| M1 | The core and `manifest`: mapping from `ExternalRef`s and confirmed names, the manifest table, the instance profile | The columns and the CSV writer only (`src/manifest.ts`) |
-| M2 | `pull`: the dataset, its attachments, metrics and findings from a results table, against a seeded hub | Not started |
-| M3 | `compare` and the refinement loop | Not started |
-| M4 | The page the desktop program launches, shared with the other bridges | Not started |
-| M5 | A real A4L course | Waits for M0 and a course willing to share |
+| **M0** | Check the facts with A4L: whether Caliper `extensions` and `learningObjectives` survive its validation, how results can leave it, whether a manifest can be joined in an analysis payload, whether its payload schema is published | Asked 2026-11-30, the note's four questions. What the replies settle about A4L is recorded here, as facts about A4L and only with the A4L team's agreement |
+| M1 | The core and `manifest`: mapping from `ExternalRef`s and confirmed names, the manifest table, the instance profile | The columns and the CSV writer (`src/manifest.ts`), 2026-11-22 |
+| M2 | `pull`: the dataset, its attachments, metrics and findings from a results table, against a seeded hub | — |
+| M3 | `compare` and the refinement loop | — |
+| M4 | The page the desktop program launches, shared with the other bridges | — |
+| M5 | A real A4L course, once M0 is answered and a course is willing to share | — |
 
 If M0 finds results cannot leave A4L at all, the bridge stops at M1 and evidence back waits.
 
