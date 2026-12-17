@@ -1,4 +1,6 @@
-*Sent by Amos Glenn by email on 2026-11-30, to Dr. Goel and Dr. Thajchayapong, the authors of the Journal of Learning Engineering paper. Kept as sent: the text below is not edited. The replies and what they settle are recorded in [plan.md](plan.md), M0.*
+*Sent by Amos Glenn by email on 2026-11-30, to Dr. Goel and Dr. Thajchayapong, the authors of the Journal of Learning Engineering paper. Kept as sent: the text below is not edited. What the replies settle about A4L is recorded in [plan.md](plan.md), M0.*
+
+*Note (2026-12-17): the replies themselves are not kept here, since this repository is public. What they settle is recorded as facts about A4L, and only with the A4L team's agreement.*
 
 ---
 
