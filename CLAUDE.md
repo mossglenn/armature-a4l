@@ -18,15 +18,15 @@ The A4L bridge: it joins a learning design kept in an Armature hub to A4L, the A
 ## The repo
 
 - `mossglenn/armature-a4l` on GitHub, public, MIT, created 2026-11-22, cloned at `~/Dev/armature-a4l`.
-- The bridge's design is Armature's `docs/a4l-bridge-plan.md`: §1 the constraints, which hold throughout (data proposes, people decide; Caliper events never turned into records, or the reverse), §4 what is recorded where, §5 the manifest and the stamp, §6 matching runtime identifiers to records, §7 `pull` and `compare`, §8 what A4L receives, §11 privacy, §12 identity and credentials (the bridge writes as the person running it), §13 testing, §16 the milestones and the demo, §17 the thirteen questions, each decided. Read §1 and the sections a milestone touches before building it.
-- `docs/plan.md` holds only what building decided, never a copy of the design: §1 the milestones and what each has built, §2 the decisions taken by Amos (a new one is numbered on), §3 the choices made in building, open to overrule, §4 the sources. Armature's `HISTORY.md` cites §2 and §3 by number, and the note's banner §1's M0: never renumber them.
+- The bridge's design lives here: `docs/plan.md` is the design and what building decided, moved from Armature's `docs/a4l-bridge-plan.md` on 2026-12-17 (GitHub issue #6), which Armature cuts to a stub with the asks of the hub. §1 the constraints, which hold throughout (data proposes, people decide; Caliper events never turned into records, or the reverse), §4 what is recorded where, §5 the manifest and the stamp, §6 matching runtime identifiers to records, §7 `pull` and `compare`, §8 what A4L receives, §11 privacy, §12 identity and credentials (the bridge writes as the person running it), §13 testing, §14 a pointer to the asks of the hub, kept as Armature's issues, §16 the milestones, each with its *Built* note, and the demo, §17 the questions, each decided (a new one is numbered on from 15), §18 the choices made in building, open to overrule, §19 the sources. Read §1 and the sections a milestone touches before building it.
+- Code, tests and records cite `docs/plan.md`'s sections by number: never renumber them. Its banner maps the four sections it held before the move (§1 to §4), which Armature's `HISTORY.md` and the note's banner still cite.
 - Read at the start: nothing else.
 
 ## Repository map
 
 - `src/manifest.ts`: the manifest's columns, its row type and the CSV writer, with its reasons in the header comment. `src/index.ts`: the package's exports.
 - `test/manifest.test.ts`: the manifest's tests, which need no hub.
-- `docs/plan.md`: what building decided (The repo, above). `docs/a4l-team-note.md`: the note to the A4L team that opened M0, kept as sent.
+- `docs/plan.md`: the design and what building decided (The repo, above). `docs/a4l-team-note.md`: the note to the A4L team that opened M0, kept as sent.
 - `.github/`: `workflows/ci.yml` (CI) and the issue templates, copies of `armature-practice/templates/`. `SECURITY.md`: the same.
 - `.claude/`: `SESSION.md`, `HISTORY.md`, and the skill's link (Where this repo's instructions live).
 
@@ -49,9 +49,9 @@ The A4L bridge: it joins a learning design kept in an Armature hub to A4L, the A
 ## Documents that follow a change
 
 - `README.md`: its status line when a milestone builds something; Developing when a command changes.
-- `docs/plan.md`: §1 when a milestone builds something, §2 a decision, §3 a building choice.
+- `docs/plan.md`: §16 a milestone's *Built* note, §17 a decision, §18 a building choice, or a dated note where the design describes it.
 - `.github/workflows/ci.yml`'s header when a job changes.
-- In Armature, by an Armature pull request: `docs/a4l-bridge-plan.md`'s status line and a dated note in §16 for a milestone built, or a dated note where a decision narrows the design; the README's row and listing for the bridge; `docs/demo-coverage.md`'s A4L row, column and section, each dot judged from what the bridge's demo shows or uses (as Armature's PRs #205 and #213 did).
+- Nothing in Armature: it keeps a line on what the bridge is and a link, and no status, plan or milestone of it (Armature's PR #312). What the bridge needs of the hub goes to Armature as an issue there (`docs/plan.md` §14).
 
 ## Sessions
 
@@ -59,10 +59,10 @@ Nothing added.
 
 ## What not to do
 
-- **No learner data, ever:** no event, raw or pseudonymized, no learner identifier, no table with a learner column, and no metric for a group under 10, or under A4L's threshold where stricter (Armature's plan §11; §17 question 9). Nothing per author (ADR-0021), and no metric whose group is one instructor's section unless the cohort is that section by design and the dataset says so (§11).
+- **No learner data, ever:** no event, raw or pseudonymized, no learner identifier, no table with a learner column, and no metric for a group under 10, or under A4L's threshold where stricter (`docs/plan.md` §11; §17 question 9). Nothing per author (ADR-0021), and no metric whose group is one instructor's section unless the cohort is that section by design and the dataset says so (§11).
 - **The manifest holds no person, no rationale and no finding, and is never stored in the graph:** it is regenerated from a commit whenever it is wanted (`src/manifest.ts`'s header; the plan's §8; ADR-0056).
 - **No A4L credentials in the first version, and never a query of A4L's warehouse:** results come back as tables someone exports from A4L, or through an API if M0 finds one; a later version reading A4L keeps the person's access in the operating system's keychain, never in the graph, a manifest or a stamp (the plan's §12; §17 question 6).
-- **Never call A4L's AI tools "agents":** *agent* is a chosen term in `@armature/vocabulary`; they are *AI learning tools* (`docs/plan.md` §2, decision 2).
+- **Never call A4L's AI tools "agents":** *agent* is a chosen term in `@armature/vocabulary`; they are *AI learning tools* (`docs/plan.md` §17, question 8).
 - **Never describe the bridge as Georgia Tech's, AI-ALOE's or 1EdTech's,** or as endorsed by them (`README.md`).
 - **Never edit `docs/a4l-team-note.md`'s text:** it is kept as sent; only its banner is annotated. It is public by Amos's choice, made before `practice.md` kept outreach out of public repos, and stays as an exception to that rule.
-- **The A4L team's words never enter this repo or its issues,** which are public. What their replies settle about A4L goes into `docs/plan.md` §1, M0, as facts about A4L, and only with their agreement (decided 2026-12-17 at this repo's migration step, `armature-practice`'s `migration/armature-a4l.md`, C1).
+- **The A4L team's words never enter this repo or its issues,** which are public. What their replies settle about A4L goes into `docs/plan.md` §16, M0, as facts about A4L, and only with their agreement (decided 2026-12-17 at this repo's migration step, `armature-practice`'s `migration/armature-a4l.md`, C1).

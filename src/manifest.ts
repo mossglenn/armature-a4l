@@ -1,4 +1,4 @@
-// The manifest: the design at one commit, in the terms A4L already holds (Armature's docs/a4l-bridge-plan.md §5).
+// The manifest: the design at one commit, in the terms A4L already holds (docs/plan.md §5).
 //
 // One row per runtime identifier and objective, so an A4L analysis payload can merge on `runtime_id` and group by
 // `objective` without parsing a list. A record aligned to no objective has one row with `objective` empty (ADR-0060).
