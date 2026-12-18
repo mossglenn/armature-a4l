@@ -2,6 +2,36 @@
 
 One entry per session, newest first, never trimmed (`practice.md` § Sessions). Read only when `SESSION.md` points here, or when no decision record or document says why something is as it is.
 
+## 2026-12-17, night (the design taken in from Armature; PR #7, armature-practice PR #23)
+
+**Where things stood at the close.** **Before M1, 2026-12-17, night; `main` at `79e0915`.** The design is in this repo since PR #7: `docs/plan.md` is the design and what building decided, moved from Armature's `docs/a4l-bridge-plan.md` (§17 question 14), which Armature cuts to a stub (its GitHub issue #313). Of the design only the manifest's columns and CSV writer are built (`src/manifest.ts`; `docs/plan.md` §16, M1). The note to the A4L team that opens M0 was sent 2026-11-30 (PR #1), and M0 waits on their reply. `@armature/client` and `@armature/types` are pinned at Armature `b41f89e`. The repo is on the shared practice since PR #2.
+
+### Done
+
+- **GitHub issue #6, the design taken in.** PR #7 (rebase, `4d34256` and `79e0915`; CI's `check` green on the pull request): `docs/plan.md` is Armature's `docs/a4l-bridge-plan.md` verbatim, with a "Moved here" banner and a map from this file's earlier §1 to §4 (§1 → §16, §2 → §17, §3 → §18, §4 → §19); §14 a dated pointer to Armature's GitHub issues #288, #316, #315 and #287; §16 M0's *Asked* and M1's *Built* notes; §17 question 14; §18 the earlier building choices with a *Later change* note; §19 the sources. `CLAUDE.md`, the README and `src/manifest.ts`'s header point at this repo's plan; the rule to write status into Armature's plan is gone. GitHub issue #6 closed by hand with a comment.
+- **armature-practice PR #23** (rebase, `17a8e69`), from a worktree: `claude/modules/hub-client.md`'s last boundary bullet says a tool's design lives in its own repo, Armature keeping a stub with its asks as issues (Armature's PR #312), with the old rule kept until a repo has taken its design in (Lint, Ledger).
+
+### Session notes
+
+- GitHub issue #6 was filed from Armature after the last close (with Armature's PR #312 and GitHub issue #313), so it came before the hand-off's M1.
+- armature-mcp's move of 2026-11-21 was the model: its `docs/plan.md` is its design, with a banner naming whose paths are whose.
+- The layout question turned on citations: Armature's `HISTORY.md` cites this file's earlier §2 and §3, and the note's banner its §1's M0, so a single file needed a map. The design was copied with `cp` and edited in place; a diff against Armature's copy showed only the intended changes.
+
+### Facts from 2026-12-17 worth keeping
+
+- §14's asks of the hub are Armature's GitHub issues #288 (delivery-stamp ADR), #316 (IRI), #315 (`ExternalSystem`) and #287 (measure); `docs/plan.md` §14.
+- A pull request closes an issue only with the bare `Closes #n` (`armature-practice`'s `issues.md`, step 3), an exception to writing "GitHub issue #n": PR #7's "Closes GitHub issue #6" did not close it.
+
+### Decisions taken
+
+- **Where the design lives:** one `docs/plan.md` in armature-mcp's shape, with a map (Amos, against the recommendation of a separate `docs/design.md`); `docs/plan.md` §17 question 14.
+- **The shared rule changed from this session** rather than left or filed (Amos, as recommended); armature-practice PR #23.
+
+### Moved from SESSION.md
+
+- The note that Armature's `SESSION.md` item 52 held this repo's state: expired, since item 52 now points to GitHub issue #6 and Armature's GitHub issue #313; `armature-practice` GitHub issue #2, which held the fixes for Armature's step, is closed.
+- The note on asks of Armature, from Armature's `SESSION.md` items 11 and 15 to Armature's GitHub issues.
+
 ## 2026-12-17, evening (the migration's in-use check; armature-practice PR #10)
 
 **Where things stood at the close.** **Before M1, 2026-12-17; `main` at `213cb4d`.** The design is accepted (2026-11-22; Armature's `docs/a4l-bridge-plan.md`), and of it only the manifest's columns and CSV writer are built (`src/manifest.ts`; `docs/plan.md` §1). The note to the A4L team that opens M0 was sent 2026-11-30 (PR #1), and M0 waits on their reply. `@armature/client` and `@armature/types` are pinned at Armature `b41f89e`. This repo is on the shared practice since PR #2, and its step of the migration is done: the in-use check passed, and `armature-practice` PR #10 marked it checked.
