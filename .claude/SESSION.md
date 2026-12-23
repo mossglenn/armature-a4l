@@ -1,10 +1,10 @@
 # The A4L bridge: where the work stands
 
-The state file (`practice.md` § Sessions): what a session needs today. The log is `HISTORY.md`.
+The state file (`practice.md` § Sessions): what a session needs today. The log is `.claude/history/`, one file per session since 2026-12-23; `HISTORY.md` is the archive before it.
 
 ## Current Phase
 
-**Before M1, 2026-12-17, night; `main` at `79e0915`.** The design is in this repo since PR #7: `docs/plan.md` is the design and what building decided, moved from Armature's `docs/a4l-bridge-plan.md` (§17 question 14), which Armature cuts to a stub (its GitHub issue #313). Of the design only the manifest's columns and CSV writer are built (`src/manifest.ts`; `docs/plan.md` §16, M1). The note to the A4L team that opens M0 was sent 2026-11-30 (PR #1), and M0 waits on their reply. `@armature/client` and `@armature/types` are pinned at Armature `b41f89e`. The repo is on the shared practice since PR #2.
+**Before M1, 2026-12-23; `main` at `8cf9ac3`.** The design is in this repo since PR #7: `docs/plan.md` is the design and what building decided, moved from Armature's `docs/a4l-bridge-plan.md` (§17 question 14), which Armature cuts to a stub (its GitHub issue #313). Of the design only the manifest's columns and CSV writer are built (`src/manifest.ts`; `docs/plan.md` §16, M1). The note to the A4L team that opens M0 was sent 2026-11-30 (PR #1), and M0 waits on their reply. `@armature/client` and `@armature/types` are pinned at Armature `b41f89e`. The repo is on the shared practice since PR #2, and since PR #8 a fresh Orca worktree gets its install from `orca.yaml` and a session its start check from `.claude/settings.json`.
 
 ## What's Next
 
@@ -28,4 +28,6 @@ None. M0 waits on the A4L team, not on anything here, and M1 does not wait on M0
 **First:** M1 (GitHub issue #3). Read `docs/plan.md` §1 and the sections M1 touches (§5, §6, §13, §16) before building it. Its first read of the hub moves the pin: read Armature's `docs/client-changes.md` since revision 2026-11-21 first. A reply from the A4L team, when it arrives, comes before M1.
 
 - A reply from the A4L team comes first when it arrives (Armature's `SESSION.md` Notes say the same until Armature's step).
+- **The start check's first real run** is the next session's start (`.claude/settings.json`, PR #8): see that its lines reach the session. Expires after that session.
+- **The worktree `orca-workspace-update`** is on the merged `docs/orca-worktree-setup`: a session started in it resets onto `main` first (`practice.md` § Sessions, step 1). Whether to remove it is armature-practice's GitHub issue #46, Amos's. Expires after the next session.
 - What the bridge asks of Armature waits there as Armature's GitHub issues #288 (the delivery-stamp ADR, Architecture Decision Record), #316 (an IRI for a record outside the hub), #315 (`ExternalSystem` values) and #287 (a measure beside `LearningMetric.unit`); `docs/plan.md` §14. None is required by M1 or M2.
