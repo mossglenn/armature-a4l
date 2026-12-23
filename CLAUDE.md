@@ -7,7 +7,7 @@ The A4L bridge: it joins a learning design kept in an Armature hub to A4L, the A
 - **Shared rules** for every Armature repo: imported at the end of this section, from `armature-practice` (private).
 - **Rules for a repo that uses a hub:** imported after them, `armature-practice/claude/modules/hub-client.md`.
 - **Issues:** the `github-issues` skill, linked into `.claude/skills/` by `armature-practice/scripts/link-skill.sh`.
-- **State and log:** `.claude/SESSION.md` and `.claude/HISTORY.md`, kept as the shared rules' Sessions section says; the close is `armature-practice/claude/update-session.md`.
+- **State and log:** `.claude/SESSION.md` and `.claude/history/`, one file per session (its `README.md`; `.claude/HISTORY.md` is the archive before 2026-12-23), kept as the shared rules' Sessions section says; the close is `armature-practice/claude/update-session.md`.
 - **Tooling facts** about this Mac, `git`, `gh`, auto mode and Claude Code: `armature-practice/claude/tooling.md`, read before scripting `git`, `gh` or shell work.
 - **If `~/Dev/armature-practice` is missing** on this machine, the imports and the close load nothing and say nothing: say so before any work.
 - **This repo's own facts:** the rest of this file. Where it disagrees with the shared rules, this file wins here and the disagreement goes to Amos.
@@ -28,7 +28,7 @@ The A4L bridge: it joins a learning design kept in an Armature hub to A4L, the A
 - `test/manifest.test.ts`: the manifest's tests, which need no hub.
 - `docs/plan.md`: the design and what building decided (The repo, above). `docs/a4l-team-note.md`: the note to the A4L team that opened M0, kept as sent.
 - `.github/`: `workflows/ci.yml` (CI) and the issue templates, copies of `armature-practice/templates/`. `SECURITY.md`: the same.
-- `.claude/`: `SESSION.md`, `HISTORY.md`, `settings.json` (the `SessionStart` hook that runs `scripts/session-start.sh`), and the skill's link (Where this repo's instructions live).
+- `.claude/`: `SESSION.md`, `history/` (the log) and `HISTORY.md` (its archive), `settings.json` (the `SessionStart` hook that runs `scripts/session-start.sh`), and the skill's link (Where this repo's instructions live).
 - `orca.yaml`, `scripts/worktree-setup.sh`, `scripts/session-start.sh`: an Orca worktree's setup (the install only; no build, ports, database or archive step, and the script's header says why) and the session's start check, a wrapper over `armature-practice/scripts/session-preflight.sh`; each has a `--self-test`, run in CI's `check`. The facts behind them are `armature-practice/claude/tooling.md` § Orca.
 
 ## Build and test
