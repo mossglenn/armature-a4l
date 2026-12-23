@@ -28,7 +28,8 @@ The A4L bridge: it joins a learning design kept in an Armature hub to A4L, the A
 - `test/manifest.test.ts`: the manifest's tests, which need no hub.
 - `docs/plan.md`: the design and what building decided (The repo, above). `docs/a4l-team-note.md`: the note to the A4L team that opened M0, kept as sent.
 - `.github/`: `workflows/ci.yml` (CI) and the issue templates, copies of `armature-practice/templates/`. `SECURITY.md`: the same.
-- `.claude/`: `SESSION.md`, `HISTORY.md`, and the skill's link (Where this repo's instructions live).
+- `.claude/`: `SESSION.md`, `HISTORY.md`, `settings.json` (the `SessionStart` hook that runs `scripts/session-start.sh`), and the skill's link (Where this repo's instructions live).
+- `orca.yaml`, `scripts/worktree-setup.sh`, `scripts/session-start.sh`: an Orca worktree's setup (the install only; no build, ports, database or archive step, and the script's header says why) and the session's start check, a wrapper over `armature-practice/scripts/session-preflight.sh`; each has a `--self-test`, run in CI's `check`. The facts behind them are `armature-practice/claude/tooling.md` § Orca.
 
 ## Build and test
 
@@ -39,7 +40,7 @@ The A4L bridge: it joins a learning design kept in an Armature hub to A4L, the A
 
 ## CI
 
-`.github/workflows/ci.yml`, the only workflow, its jobs described in its header: `check` (typecheck and the tests). The `contract` job comes with `pull` (M2). Its runs on `main`: `gh run list --workflow ci.yml --branch main`.
+`.github/workflows/ci.yml`, the only workflow, its jobs described in its header: `check` (typecheck, the tests, the two scripts' `--self-test`). The `contract` job comes with `pull` (M2). Its runs on `main`: `gh run list --workflow ci.yml --branch main`.
 
 ## Branches and commits
 

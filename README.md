@@ -24,6 +24,8 @@ pnpm run typecheck
 pnpm test
 ```
 
+In an Orca worktree, `orca.yaml` runs `scripts/worktree-setup.sh`, which installs. `bash scripts/worktree-setup.sh --self-test` and `bash scripts/session-start.sh --self-test` check the setup and the session's start check without reaching anything real.
+
 ## License
 
 MIT
